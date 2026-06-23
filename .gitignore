@@ -1,0 +1,17 @@
+# Sample data is delivered separately as SAMPLE.rar; the extracted tree and
+# generated outputs are not committed.
+/data/
+/output/
+*.rar
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage

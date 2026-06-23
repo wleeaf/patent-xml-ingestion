@@ -1,0 +1,4 @@
+# Runtime dependency. Install with:  pip install -r requirements.txt
+lxml>=4.9
+# Dev/test:  pip install pytest
+pytest>=7.0
